@@ -1,0 +1,31 @@
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+
+venv/
+.env/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# IDE
+
+.vscode/
+.idea/
+
+# App settings
+
+image_converter_settings.json
+
+# Build / dist
+
+build/
+dist/
+*.spec

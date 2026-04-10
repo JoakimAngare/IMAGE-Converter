@@ -1,0 +1,3 @@
+Pillow
+sv-ttk
+tkinterdnd2
